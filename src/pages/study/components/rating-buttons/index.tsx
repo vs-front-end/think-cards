@@ -4,6 +4,7 @@ import { cn } from "@stellar-ui-kit/shared";
 type RatingButtonsProps = {
   previewIntervals: Record<number, string> | null | undefined;
   onAnswer: (rating: 1 | 2 | 3 | 4) => void;
+  hint?: string;
 };
 
 const COLOR_MAP = {
@@ -26,6 +27,7 @@ const RATINGS = [
 export const RatingButtons = ({
   previewIntervals,
   onAnswer,
+  hint,
 }: RatingButtonsProps) => {
   const { t } = useTranslation();
 
@@ -56,7 +58,7 @@ export const RatingButtons = ({
       </div>
 
       <span className="mt-1 hidden text-[10px] font-medium text-muted md:block">
-        {t("studyRatingHint")}
+        {hint ?? t("studyRatingHint")}
       </span>
     </div>
   );

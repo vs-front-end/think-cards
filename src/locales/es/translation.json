@@ -386,6 +386,7 @@
   "studyRevealSpace": "[Espacio]",
   "studyRevealHint": "Presiona {{key}} para revelar la respuesta",
   "studyRatingHint": "Presiona 1, 2, 3 o 4 para responder",
+  "studyRatingFlipHint": "Presiona 1, 2, 3 o 4 para responder · {{key}} o haz clic en la tarjeta para girarla",
   "statsActivityToday": "Progreso de hoy",
   "statsCardDist": "Distribución de tarjetas",
   "statsDueNext7": "Pendientes en los próximos 7 días",

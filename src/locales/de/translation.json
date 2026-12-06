@@ -386,6 +386,7 @@
   "studyRevealSpace": "[Leertaste]",
   "studyRevealHint": "Drücke {{key}}, um die Antwort zu zeigen",
   "studyRatingHint": "Drücke 1, 2, 3 oder 4, um zu antworten",
+  "studyRatingFlipHint": "Drücke 1, 2, 3 oder 4, um zu antworten · {{key}} oder klicke auf die Karte, um sie umzudrehen",
   "statsActivityToday": "Heutiger Fortschritt",
   "statsCardDist": "Kartenverteilung",
   "statsDueNext7": "Fällig in den nächsten 7 Tagen",

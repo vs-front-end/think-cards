@@ -1,5 +1,6 @@
 import DOMPurify from "dompurify";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { MouseEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { useNavigate } from "@tanstack/react-router";
 import { Button, InputText, Text } from "@stellar-ui-kit/web";
@@ -162,9 +163,10 @@ const StudySession = ({ deckId, mode }: StudySessionProps) => {
         return;
       }
 
-      if (e.code === "Space" && !revealed && currentCard?.type !== "typing") {
+      if (e.code === "Space" && currentCard?.type !== "typing") {
         e.preventDefault();
-        handleReveal();
+        if (revealed) setFlipped((f) => !f);
+        else handleReveal();
         return;
       }
 
@@ -258,6 +260,17 @@ const StudySession = ({ deckId, mode }: StudySessionProps) => {
       ? t("studyTypingLabel")
       : undefined;
 
+  const showingBack = isTyping ? revealed : flipped;
+  const canFlip = !isTyping && revealed;
+
+  const handleCardClick = (e: MouseEvent<HTMLDivElement>) => {
+    if (!canFlip) return;
+    if (e.target instanceof Element && e.target.closest("a, button, audio")) {
+      return;
+    }
+    setFlipped((f) => !f);
+  };
+
   const frontLabel = cardTypeLabel ?? t("studyFrontLabel");
   const backLabel = cardTypeLabel ?? t("studyBackLabel");
 
@@ -291,8 +304,10 @@ const StudySession = ({ deckId, mode }: StudySessionProps) => {
 
       <div className="w-full max-w-md" style={{ perspective: "1200px" }}>
         <div
+          onClick={handleCardClick}
           className={cn(
             "grid [transform-style:preserve-3d]",
+            canFlip && "cursor-pointer",
             noAnim
               ? "transition-none"
               : "transition-transform duration-600 [transition-timing-function:cubic-bezier(0.4,0,0.2,1)]",
@@ -312,7 +327,7 @@ const StudySession = ({ deckId, mode }: StudySessionProps) => {
               progress={progress}
               html={sanitizedFront}
               lang={deckLanguage}
-              active={isTyping || !revealed}
+              active={isTyping || !flipped}
             />
 
             {isTyping && typingChecked && (
@@ -347,15 +362,15 @@ const StudySession = ({ deckId, mode }: StudySessionProps) => {
                 progress={progress}
                 html={sanitizedBack}
                 lang={deckLanguage}
-                active={revealed}
+                active={flipped}
               />
             </div>
           )}
         </div>
       </div>
 
-      {(revealed ? backAudio : frontAudio) && (
-        <AudioPlayer src={(revealed ? backAudio : frontAudio) as string} />
+      {(showingBack ? backAudio : frontAudio) && (
+        <AudioPlayer src={(showingBack ? backAudio : frontAudio) as string} />
       )}
 
       {isTyping && !typingChecked && (
@@ -458,6 +473,7 @@ const StudySession = ({ deckId, mode }: StudySessionProps) => {
         <RatingButtons
           previewIntervals={previewIntervals}
           onAnswer={handleAnswer}
+          hint={t("studyRatingFlipHint", { key: t("studyRevealSpace") })}
         />
       )}
     </div>

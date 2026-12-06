@@ -386,6 +386,7 @@
   "studyRevealSpace": "[空格]",
   "studyRevealHint": "按 {{key}} 显示答案",
   "studyRatingHint": "按 1、2、3 或 4 评分",
+  "studyRatingFlipHint": "按 1、2、3 或 4 评分 · 按 {{key}} 或点击卡片翻转",
   "statsActivityToday": "今日进度",
   "statsCardDist": "卡片分布",
   "statsDueNext7": "未来 7 天待复习",

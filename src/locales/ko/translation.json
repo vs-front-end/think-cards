@@ -386,6 +386,7 @@
   "studyRevealSpace": "[스페이스]",
   "studyRevealHint": "{{key}}을(를) 눌러 정답을 보세요",
   "studyRatingHint": "1, 2, 3, 4를 눌러 답하세요",
+  "studyRatingFlipHint": "1, 2, 3, 4를 눌러 답하세요 · {{key}} 또는 카드를 클릭하면 뒤집혀요",
   "statsActivityToday": "오늘의 진행 상황",
   "statsCardDist": "카드 분포",
   "statsDueNext7": "앞으로 7일 내 복습 예정",

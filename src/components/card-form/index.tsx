@@ -47,6 +47,7 @@ export const CardForm = ({ card, defaultDeckId }: ICardFormProps) => {
   const updateCard = useUpdateCard();
 
   const isEdit = !!card;
+  const canChangeType = card?.type !== "cloze";
 
   const [deckId, setDeckId] = useState(card?.deck_id ?? defaultDeckId ?? "");
   const [type, setType] = useState<CardType>(card?.type ?? "basic");
@@ -222,7 +223,7 @@ export const CardForm = ({ card, defaultDeckId }: ICardFormProps) => {
       </div>
 
       <div className="flex flex-col gap-6">
-        <div className={cn("flex flex-col gap-3", !isEdit && "sm:flex-row")}>
+        <div className={cn("flex flex-col gap-3", canChangeType && "sm:flex-row")}>
           <div className="flex flex-1 flex-col gap-1.5">
             <Label>{t("cardModalDeckLabel")}</Label>
 
@@ -253,7 +254,7 @@ export const CardForm = ({ card, defaultDeckId }: ICardFormProps) => {
             )}
           </div>
 
-          {!isEdit && (
+          {canChangeType && (
             <div className="flex flex-col gap-1.5">
               <Label>{t("cardModalTypeLabel")}</Label>
 
@@ -269,9 +270,11 @@ export const CardForm = ({ card, defaultDeckId }: ICardFormProps) => {
                   <SelectItem value="basic">
                     {t("cardModalTypeBasic")}
                   </SelectItem>
-                  <SelectItem value="cloze">
-                    {t("cardModalTypeCloze")}
-                  </SelectItem>
+                  {!isEdit && (
+                    <SelectItem value="cloze">
+                      {t("cardModalTypeCloze")}
+                    </SelectItem>
+                  )}
                   <SelectItem value="typing">
                     {t("cardModalTypeTyping")}
                   </SelectItem>

@@ -24,6 +24,9 @@ import {
   Text,
 } from "@stellar-ui-kit/web";
 
+const containsDeck = (nodes: DeckNode[], id: string | null): boolean =>
+  !!id && nodes.some((n) => n.id === id || containsDeck(n.children, id));
+
 const DeckTreeItem = ({
   node,
   depth,
@@ -45,7 +48,9 @@ const DeckTreeItem = ({
 }) => {
   const navigateToStudy = useNavigateToStudy();
 
-  const [expanded, setExpanded] = useState(true);
+  const [expanded, setExpanded] = useState(() =>
+    containsDeck(node.children, selectedId),
+  );
   const hasChildren = node.children.length > 0;
   const isSelected = selectedId === node.id;
   const isRail = appearance === "rail";

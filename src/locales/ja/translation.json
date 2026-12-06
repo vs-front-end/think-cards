@@ -386,6 +386,7 @@
   "studyRevealSpace": "[スペース]",
   "studyRevealHint": "{{key}}を押すと答えが表示されます",
   "studyRatingHint": "1、2、3、4 を押して評価します",
+  "studyRatingFlipHint": "1、2、3、4 を押して評価します · {{key}} またはカードをクリックで裏返す",
   "statsActivityToday": "今日の進捗",
   "statsCardDist": "カードの分布",
   "statsDueNext7": "今後7日間の期限",

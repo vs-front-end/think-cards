@@ -391,6 +391,7 @@
   "studyRevealSpace": "[Пробел]",
   "studyRevealHint": "Нажмите {{key}}, чтобы показать ответ",
   "studyRatingHint": "Нажмите 1, 2, 3 или 4 для ответа",
+  "studyRatingFlipHint": "Нажмите 1, 2, 3 или 4 для ответа · {{key}} или клик по карточке, чтобы перевернуть",
   "statsActivityToday": "Прогресс за сегодня",
   "statsCardDist": "Распределение карточек",
   "statsDueNext7": "К повторению в ближайшие 7 дней",

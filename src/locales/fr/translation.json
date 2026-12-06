@@ -386,6 +386,7 @@
   "studyRevealSpace": "[Espace]",
   "studyRevealHint": "Appuie sur {{key}} pour révéler la réponse",
   "studyRatingHint": "Appuie sur 1, 2, 3 ou 4 pour répondre",
+  "studyRatingFlipHint": "Appuie sur 1, 2, 3 ou 4 pour répondre · {{key}} ou clique sur la carte pour la retourner",
   "statsActivityToday": "Progression du jour",
   "statsCardDist": "Répartition des cartes",
   "statsDueNext7": "À réviser dans les 7 prochains jours",
