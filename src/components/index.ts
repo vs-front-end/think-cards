@@ -7,5 +7,7 @@ export * from "./delete-deck-dialog";
 export * from "./feedback-modal";
 export * from "./header";
 export * from "./loader";
+export * from "./share-modal";
+export * from "./share-modal/signal";
 export * from "./sidebar";
 export * from "./social-auth-buttons";

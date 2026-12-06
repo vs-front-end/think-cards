@@ -8,7 +8,7 @@ import { cn } from "@stellar-ui-kit/shared";
 import { Pause, Play } from "lucide-react";
 import { toast } from "sonner";
 import { useLiveQuery } from "dexie-react-hooks";
-import { Loader } from "@/components";
+import { Loader, requestSharePrompt } from "@/components";
 import { db } from "@/lib/db";
 import { useStudySession } from "@/hooks";
 import type { StudyMode } from "@/hooks/useStudySession";
@@ -104,7 +104,10 @@ const StudySession = ({ deckId, mode }: StudySessionProps) => {
 
   const handleFinish = useCallback(() => {
     saveSession().catch(console.error);
-    if (mode === "scheduled" && answeredCount > 0) requestOnboardingSurvey();
+    if (mode === "scheduled" && answeredCount > 0) {
+      requestOnboardingSurvey();
+      requestSharePrompt();
+    }
     navigate({ to: "/dashboard" });
   }, [saveSession, answeredCount, mode, navigate]);
 

@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "이 덱을 읽지 못했어요. 지원되지 않는 레이아웃일 수 있어요.",
   "ankiImportErrorTooLarge": "파일이 너무 큽니다. 최대 크기는 {{max}}MB입니다.",
   "navImportCards": "카드 생성",
-  "navImportCardsHint": "AI로 카드 만들기"
+  "navImportCardsHint": "AI로 카드 만들기",
+  "shareNav": "공유",
+  "shareTitle": "ThinkCards 공유하기",
+  "shareMilestoneTitle_one": "{{count}}일 연속! 🔥",
+  "shareMilestoneTitle_other": "{{count}}일 연속! 🔥",
+  "shareCopyLink": "링크 복사",
+  "shareLinkCopied": "링크를 복사했어요",
+  "shareDesc": "시험, 외국어, 업무 때문에 공부하는 사람을 알고 있나요? LinkedIn이나 X에서 ThinkCards를 알려주세요. 게시물은 이미 작성되어 있으니 확인하고 올리기만 하면 돼요.",
+  "shareMilestoneDesc_one": "{{count}}일 연속으로 공부했어요. LinkedIn이나 X에 기록을 공유해 보세요. 게시물은 이미 작성되어 있으니 확인하고 올리기만 하면 돼요.",
+  "shareMilestoneDesc_other": "{{count}}일 연속으로 공부했어요. LinkedIn이나 X에 기록을 공유해 보세요. 게시물은 이미 작성되어 있으니 확인하고 올리기만 하면 돼요.",
+  "shareLinkedInHint": "LinkedIn은 앱이 게시물 내용을 채우는 걸 허용하지 않아서 텍스트를 복사해 둬요. LinkedIn이 열리면 붙여넣기만 하세요.",
+  "shareLinkedInCopied": "게시물 텍스트를 복사했어요. LinkedIn 창에 붙여넣으세요.",
+  "shareStreakPrefix_one": "{{count}}일 연속 공부 중 🔥",
+  "shareStreakPrefix_other": "{{count}}일 연속 공부 중 🔥",
+  "shareTextMain": "시험 준비 중이거나 외국어를 배우고 있나요? ThinkCards는 공부한 내용을 확실히 기억하게 도와주는 무료 플래시카드 앱이에요. 잊어버리기 직전에 맞춰 매일의 복습을 알아서 짜줘요.",
+  "shareTextExtra": "AI로 카드를 만들거나 Anki 덱을 가져올 수 있어요."
 }

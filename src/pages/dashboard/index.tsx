@@ -4,7 +4,15 @@ import { useNavigate } from "@tanstack/react-router";
 import { useSyncStore } from "@/store";
 import { filterTree } from "@/utils";
 import type { IDeck } from "@/lib/db";
-import { DeckModal, DeleteDeckDialog } from "@/components";
+import {
+  DeckModal,
+  DeleteDeckDialog,
+  ShareModal,
+  clearSharePromptPending,
+  getDueMilestone,
+  isSharePromptPending,
+  markMilestonesShown,
+} from "@/components";
 import { cn } from "@stellar-ui-kit/shared";
 
 import {
@@ -143,7 +151,7 @@ export const DashboardPage = () => {
   const { t } = useTranslation();
   useDocumentHead({ title: t("dashboardTitle") });
 
-  const { data, isLoading } = useDashboardData();
+  const { data, isLoading, isFetching } = useDashboardData();
   const { data: flatDecks = [] } = useDecksList();
 
   const navigate = useNavigate();
@@ -158,6 +166,25 @@ export const DashboardPage = () => {
     isOnboardingDone(),
   );
   const [surveyOpen, setSurveyOpen] = useState(false);
+  const [surveyThisVisit] = useState(() => isOnboardingSurveyPending());
+  const [shareMilestone, setShareMilestone] = useState<number | null>(null);
+  const [shareOpen, setShareOpen] = useState(false);
+
+  const streak = data?.streak;
+
+  useEffect(() => {
+    if (surveyThisVisit || streak === undefined || isFetching) return;
+    if (!isSharePromptPending()) return;
+
+    clearSharePromptPending();
+
+    const milestone = getDueMilestone(streak);
+    if (!milestone) return;
+
+    markMilestonesShown(streak);
+    setShareMilestone(milestone);
+    setShareOpen(true);
+  }, [surveyThisVisit, streak, isFetching]);
 
   useEffect(() => {
     if (!isOnboardingSurveyPending()) return;
@@ -407,6 +434,12 @@ export const DashboardPage = () => {
       {showOnboarding && (
         <OnboardingTour onDone={() => setOnboardingDismissed(true)} />
       )}
+
+      <ShareModal
+        open={shareOpen}
+        onOpenChange={setShareOpen}
+        milestone={shareMilestone}
+      />
 
       <OnboardingSurvey
         open={surveyOpen}

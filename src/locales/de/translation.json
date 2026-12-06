@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "Dieser Stapel konnte nicht gelesen werden. Er nutzt möglicherweise ein nicht unterstütztes Layout.",
   "ankiImportErrorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt {{max}} MB.",
   "navImportCards": "Karten generieren",
-  "navImportCardsHint": "Karten mit KI erstellen"
+  "navImportCardsHint": "Karten mit KI erstellen",
+  "shareNav": "Teilen",
+  "shareTitle": "ThinkCards teilen",
+  "shareMilestoneTitle_one": "{{count}} Tag in Folge! 🔥",
+  "shareMilestoneTitle_other": "{{count}} Tage in Folge! 🔥",
+  "shareCopyLink": "Link kopieren",
+  "shareLinkCopied": "Link kopiert",
+  "shareDesc": "Kennst du jemanden, der für Prüfungen, Sprachen oder den Job lernt? Erzähl auf LinkedIn oder X von ThinkCards. Der Beitrag ist schon geschrieben, du musst ihn nur prüfen und posten.",
+  "shareMilestoneDesc_one": "Du hast {{count}} Tag in Folge gelernt. Teile deine Serie auf LinkedIn oder X: Der Beitrag ist schon geschrieben, du musst ihn nur prüfen und posten.",
+  "shareMilestoneDesc_other": "Du hast {{count}} Tage in Folge gelernt. Teile deine Serie auf LinkedIn oder X: Der Beitrag ist schon geschrieben, du musst ihn nur prüfen und posten.",
+  "shareLinkedInHint": "LinkedIn erlaubt Apps nicht, den Beitragstext auszufüllen, deshalb kopieren wir ihn für dich. Wenn LinkedIn sich öffnet, füge ihn einfach ein.",
+  "shareLinkedInCopied": "Text kopiert. Füge ihn im LinkedIn-Fenster ein.",
+  "shareStreakPrefix_one": "{{count}} Tag in Folge gelernt 🔥",
+  "shareStreakPrefix_other": "{{count}} Tage in Folge gelernt 🔥",
+  "shareTextMain": "Lernst du für Prüfungen oder eine Sprache? ThinkCards ist eine kostenlose Karteikarten-App, die dir hilft, Gelerntes zu behalten: Sie plant deine tägliche Wiederholung selbst, genau bevor du vergisst.",
+  "shareTextExtra": "Karten mit KI erstellen oder Anki-Decks importieren."
 }

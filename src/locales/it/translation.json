@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "Impossibile leggere questo mazzo. Potrebbe usare un layout non supportato.",
   "ankiImportErrorTooLarge": "Questo file è troppo grande. La dimensione massima è {{max}} MB.",
   "navImportCards": "Genera carte",
-  "navImportCardsHint": "Crea carte con l'IA"
+  "navImportCardsHint": "Crea carte con l'IA",
+  "shareNav": "Condividi",
+  "shareTitle": "Condividi ThinkCards",
+  "shareMilestoneTitle_one": "{{count}} giorno di fila! 🔥",
+  "shareMilestoneTitle_other": "{{count}} giorni di fila! 🔥",
+  "shareCopyLink": "Copia link",
+  "shareLinkCopied": "Link copiato",
+  "shareDesc": "Conosci qualcuno che studia per esami, lingue o lavoro? Parlagli di ThinkCards su LinkedIn o X. Il post è già scritto, devi solo rileggerlo e pubblicarlo.",
+  "shareMilestoneDesc_one": "Hai studiato {{count}} giorno di fila. Condividi la tua serie su LinkedIn o X: il post è già scritto, devi solo rileggerlo e pubblicarlo.",
+  "shareMilestoneDesc_other": "Hai studiato {{count}} giorni di fila. Condividi la tua serie su LinkedIn o X: il post è già scritto, devi solo rileggerlo e pubblicarlo.",
+  "shareLinkedInHint": "LinkedIn non permette alle app di compilare il testo del post, quindi lo copiamo noi per te. Quando si apre LinkedIn, incollalo.",
+  "shareLinkedInCopied": "Testo copiato. Incollalo nella finestra di LinkedIn.",
+  "shareStreakPrefix_one": "{{count}} giorno di studio di fila 🔥",
+  "shareStreakPrefix_other": "{{count}} giorni di studio di fila 🔥",
+  "shareTextMain": "Studi per gli esami o stai imparando una lingua? ThinkCards è un'app di flashcard gratuita che ti aiuta a fissare ciò che studi: prepara da sola il ripasso del giorno, proprio prima che tu dimentichi.",
+  "shareTextExtra": "Crea le carte con l'IA o importa i tuoi mazzi Anki."
 }

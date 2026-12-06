@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "无法读取该牌组，它可能使用了不受支持的布局。",
   "ankiImportErrorTooLarge": "该文件过大。最大大小为 {{max}} MB。",
   "navImportCards": "生成卡片",
-  "navImportCardsHint": "用 AI 创建卡片"
+  "navImportCardsHint": "用 AI 创建卡片",
+  "shareNav": "分享",
+  "shareTitle": "分享 ThinkCards",
+  "shareMilestoneTitle_one": "连续 {{count}} 天！🔥",
+  "shareMilestoneTitle_other": "连续 {{count}} 天！🔥",
+  "shareCopyLink": "复制链接",
+  "shareLinkCopied": "链接已复制",
+  "shareDesc": "身边有人在为考试、语言或工作学习吗？在 LinkedIn 或 X 上介绍 ThinkCards 吧。帖子已经写好，你只需检查并发布。",
+  "shareMilestoneDesc_one": "你已连续学习 {{count}} 天。在 LinkedIn 或 X 上分享你的记录吧：帖子已经写好，你只需检查并发布。",
+  "shareMilestoneDesc_other": "你已连续学习 {{count}} 天。在 LinkedIn 或 X 上分享你的记录吧：帖子已经写好，你只需检查并发布。",
+  "shareLinkedInHint": "LinkedIn 不允许应用自动填写帖子内容，所以我们帮你复制好了。LinkedIn 打开后直接粘贴即可。",
+  "shareLinkedInCopied": "帖子文字已复制，请粘贴到 LinkedIn 窗口中。",
+  "shareStreakPrefix_one": "已连续学习 {{count}} 天 🔥",
+  "shareStreakPrefix_other": "已连续学习 {{count}} 天 🔥",
+  "shareTextMain": "在备考还是在学外语？ThinkCards 是一款免费的闪卡应用，帮你牢牢记住学过的内容：它会在你快要忘记时，自动安排每天的复习。",
+  "shareTextExtra": "你可以用 AI 生成卡片，或导入 Anki 卡组。"
 }

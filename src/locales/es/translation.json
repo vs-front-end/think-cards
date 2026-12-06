@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "No se pudo leer este mazo. Puede que use un diseño no compatible.",
   "ankiImportErrorTooLarge": "Este archivo es demasiado grande. El tamaño máximo es {{max}} MB.",
   "navImportCards": "Generar Tarjetas",
-  "navImportCardsHint": "Crea tarjetas con IA"
+  "navImportCardsHint": "Crea tarjetas con IA",
+  "shareNav": "Compartir",
+  "shareTitle": "Compartir ThinkCards",
+  "shareMilestoneTitle_one": "¡{{count}} día seguido! 🔥",
+  "shareMilestoneTitle_other": "¡{{count}} días seguidos! 🔥",
+  "shareCopyLink": "Copiar enlace",
+  "shareLinkCopied": "Enlace copiado",
+  "shareDesc": "¿Conoces a alguien que estudia para exámenes, idiomas o el trabajo? Háblale de ThinkCards en LinkedIn o X. La publicación ya está escrita, solo la revisas y publicas.",
+  "shareMilestoneDesc_one": "Has estudiado {{count}} día seguido. Comparte tu racha en LinkedIn o X: la publicación ya está escrita, solo la revisas y publicas.",
+  "shareMilestoneDesc_other": "Has estudiado {{count}} días seguidos. Comparte tu racha en LinkedIn o X: la publicación ya está escrita, solo la revisas y publicas.",
+  "shareLinkedInHint": "LinkedIn no permite que las apps rellenen el texto, así que lo copiamos por ti. Cuando se abra LinkedIn, solo pégalo.",
+  "shareLinkedInCopied": "Texto copiado. Pégalo en la ventana de LinkedIn.",
+  "shareStreakPrefix_one": "{{count}} día seguido estudiando 🔥",
+  "shareStreakPrefix_other": "{{count}} días seguidos estudiando 🔥",
+  "shareTextMain": "¿Estudias para exámenes o aprendes un idioma? ThinkCards es una app de flashcards gratis que te ayuda a fijar lo que estudias: arma sola tu repaso del día, justo antes de que lo olvides.",
+  "shareTextExtra": "Crea tarjetas con IA o importa tus mazos de Anki."
 }

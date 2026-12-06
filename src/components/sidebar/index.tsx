@@ -6,6 +6,7 @@ import { Link, useLocation, useNavigate } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { useDashboardData, useProfile, useSignOut } from "@/hooks";
 import { FeedbackModal } from "@/components/feedback-modal";
+import { ShareModal } from "@/components/share-modal";
 
 import {
   Avatar,
@@ -33,6 +34,7 @@ import {
   LogOut,
   MessageSquarePlus,
   Settings,
+  Share2,
 } from "lucide-react";
 
 const ROUTES = [
@@ -49,6 +51,7 @@ export function Sidebar() {
   const navigate = useNavigate();
   const pathname = useLocation({ select: (loc) => loc.pathname });
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
 
   const collapsed = useSidebarStore((s) => s.collapsed);
   const toggle = useSidebarStore((s) => s.toggle);
@@ -201,6 +204,32 @@ export function Sidebar() {
               return <li key={to}>{item}</li>;
             })}
 
+            <li key="share">
+              {collapsed ? (
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <button
+                      type="button"
+                      onClick={() => setShareOpen(true)}
+                      className="flex items-center justify-center size-10 mx-auto rounded-lg text-muted transition-colors hover:bg-surface hover:text-foreground opacity-90"
+                    >
+                      <Share2 className="size-4 shrink-0" />
+                    </button>
+                  </TooltipTrigger>
+                  <TooltipContent side="right">{t("shareNav")}</TooltipContent>
+                </Tooltip>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setShareOpen(true)}
+                  className="flex w-full items-center overflow-hidden whitespace-nowrap gap-3 rounded-lg px-3 py-2 text-sm text-muted transition-colors hover:bg-surface hover:text-foreground opacity-90"
+                >
+                  <Share2 className="size-4 shrink-0" />
+                  {t("shareNav")}
+                </button>
+              )}
+            </li>
+
             <li key="feedback">
               {collapsed ? (
                 <Tooltip>
@@ -231,6 +260,7 @@ export function Sidebar() {
           </ul>
 
           <FeedbackModal open={feedbackOpen} onOpenChange={setFeedbackOpen} />
+          <ShareModal open={shareOpen} onOpenChange={setShareOpen} />
         </nav>
 
         <div

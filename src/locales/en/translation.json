@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "Could not read this deck. It may use an unsupported layout.",
   "ankiImportErrorTooLarge": "This file is too large. The maximum size is {{max}} MB.",
   "navImportCards": "Generate Cards",
-  "navImportCardsHint": "Create cards with AI"
+  "navImportCardsHint": "Create cards with AI",
+  "shareNav": "Share",
+  "shareTitle": "Share ThinkCards",
+  "shareMilestoneTitle_one": "{{count}}-day streak! 🔥",
+  "shareMilestoneTitle_other": "{{count}}-day streak! 🔥",
+  "shareCopyLink": "Copy link",
+  "shareLinkCopied": "Link copied",
+  "shareDesc": "Know someone who studies for exams, languages or work? Tell them about ThinkCards on LinkedIn or X. The post is already written, you just review it and publish.",
+  "shareMilestoneDesc_one": "You've studied {{count}} day in a row. Share your streak on LinkedIn or X: the post is already written, you just review it and publish.",
+  "shareMilestoneDesc_other": "You've studied {{count}} days in a row. Share your streak on LinkedIn or X: the post is already written, you just review it and publish.",
+  "shareLinkedInHint": "LinkedIn doesn't let apps fill in the post text, so we copy it for you. When LinkedIn opens, just paste it.",
+  "shareLinkedInCopied": "Post text copied. Paste it in the LinkedIn window.",
+  "shareStreakPrefix_one": "{{count}} day in a row studying 🔥",
+  "shareStreakPrefix_other": "{{count}} days in a row studying 🔥",
+  "shareTextMain": "Studying for exams or learning a language? ThinkCards is a free flashcard app that helps you lock in what you study: it builds your daily review on its own, right when you're about to forget.",
+  "shareTextExtra": "Create cards with AI or import your Anki decks."
 }

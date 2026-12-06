@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "Impossible de lire ce paquet. Il utilise peut-être une disposition non prise en charge.",
   "ankiImportErrorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de {{max}} Mo.",
   "navImportCards": "Générer des cartes",
-  "navImportCardsHint": "Crée des cartes avec une IA"
+  "navImportCardsHint": "Crée des cartes avec une IA",
+  "shareNav": "Partager",
+  "shareTitle": "Partager ThinkCards",
+  "shareMilestoneTitle_one": "{{count}} jour d'affilée ! 🔥",
+  "shareMilestoneTitle_other": "{{count}} jours d'affilée ! 🔥",
+  "shareCopyLink": "Copier le lien",
+  "shareLinkCopied": "Lien copié",
+  "shareDesc": "Tu connais quelqu'un qui révise pour des examens, une langue ou le travail ? Parle-lui de ThinkCards sur LinkedIn ou X. Le post est déjà rédigé, tu n'as qu'à le relire et le publier.",
+  "shareMilestoneDesc_one": "Tu as révisé {{count}} jour d'affilée. Partage ta série sur LinkedIn ou X : le post est déjà rédigé, tu n'as qu'à le relire et le publier.",
+  "shareMilestoneDesc_other": "Tu as révisé {{count}} jours d'affilée. Partage ta série sur LinkedIn ou X : le post est déjà rédigé, tu n'as qu'à le relire et le publier.",
+  "shareLinkedInHint": "LinkedIn ne permet pas aux applis de remplir le texte du post, alors on le copie pour toi. Quand LinkedIn s'ouvre, colle-le simplement.",
+  "shareLinkedInCopied": "Texte copié. Colle-le dans la fenêtre LinkedIn.",
+  "shareStreakPrefix_one": "{{count}} jour de révision d'affilée 🔥",
+  "shareStreakPrefix_other": "{{count}} jours de révision d'affilée 🔥",
+  "shareTextMain": "Tu révises des examens ou tu apprends une langue ? ThinkCards est une appli de flashcards gratuite qui t'aide à retenir ce que tu étudies : elle prépare seule tes révisions du jour, juste avant que tu oublies.",
+  "shareTextExtra": "Crée tes cartes avec l'IA ou importe tes decks Anki."
 }

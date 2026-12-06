@@ -608,5 +608,20 @@
   "ankiImportErrorParse": "このデッキを読み込めませんでした。サポートされていないレイアウトの可能性があります。",
   "ankiImportErrorTooLarge": "このファイルは大きすぎます。最大サイズは {{max}} MB です。",
   "navImportCards": "カードを生成",
-  "navImportCardsHint": "AIでカードを作成"
+  "navImportCardsHint": "AIでカードを作成",
+  "shareNav": "シェア",
+  "shareTitle": "ThinkCards をシェア",
+  "shareMilestoneTitle_one": "{{count}}日連続！🔥",
+  "shareMilestoneTitle_other": "{{count}}日連続！🔥",
+  "shareCopyLink": "リンクをコピー",
+  "shareLinkCopied": "リンクをコピーしました",
+  "shareDesc": "試験や語学、仕事のために勉強している知り合いはいますか？LinkedIn や X で ThinkCards を紹介しましょう。投稿文は用意済みなので、確認して投稿するだけです。",
+  "shareMilestoneDesc_one": "{{count}}日連続で学習しました。LinkedIn や X で記録をシェアしましょう。投稿文は用意済みなので、確認して投稿するだけです。",
+  "shareMilestoneDesc_other": "{{count}}日連続で学習しました。LinkedIn や X で記録をシェアしましょう。投稿文は用意済みなので、確認して投稿するだけです。",
+  "shareLinkedInHint": "LinkedIn ではアプリから投稿文を入力できないため、テキストをコピーしておきます。LinkedIn が開いたら貼り付けるだけです。",
+  "shareLinkedInCopied": "投稿文をコピーしました。LinkedIn の画面に貼り付けてください。",
+  "shareStreakPrefix_one": "{{count}}日連続で学習中 🔥",
+  "shareStreakPrefix_other": "{{count}}日連続で学習中 🔥",
+  "shareTextMain": "試験勉強中ですか？それとも語学を学んでいますか？ThinkCards は、勉強した内容を定着させる無料のフラッシュカードアプリです。忘れそうなタイミングで、毎日の復習を自動で組み立てます。",
+  "shareTextExtra": "AI でカードを作成したり、Anki のデッキをインポートしたりできます。"
 }
